@@ -1,0 +1,1 @@
+This app uses the [Open Weather Map API](https://https://openweathermap.org/)
